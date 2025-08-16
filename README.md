@@ -1,20 +1,12 @@
-# La Flor de Trigo – Interactive Bakery Site
+# La Flor de Trigo – Interactive Bakery Site (Fixed)
 
-A ready-to-deploy React + Tailwind website. Replace **public/logo.png** with your real logo.
+This version adds **@vitejs/plugin-react** and a **vite.config.js** so Vercel builds cleanly.
 
 ## Quick Start
-```bash
 npm install
 npm run dev
-```
 
-## Build for production
-```bash
-npm run build
-npm run preview
-```
-
-## Deploy
-- **Vercel**: Import this repo, one-click deploy.
-- **CodeSandbox**: Upload ZIP, it will auto-install and run.
-- **Netlify**: Drag `dist/` after `npm run build`.
+## Build on Vercel
+Framework: Vite
+Build Command: npm run build
+Output Directory: dist
